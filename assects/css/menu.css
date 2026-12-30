@@ -1,0 +1,61 @@
+.menu {
+    display: flex;
+    min-height: 100vh;
+}
+
+.menu aside {
+    background-color: #142B49;
+    width: 260px;
+    height: 100vh;
+    padding: 20px;
+    flex-shrink: 0;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    overflow-y: auto;
+}
+.menu aside nav img {
+    height: 50px;
+}
+
+.menu nav li {
+    list-style: none;
+}
+.menu nav a{
+    color: white;
+}
+
+.menu .logo img {
+    height: 150px;
+    padding-left: 20px;
+}
+
+.menu .linha {
+    background-color: #560000;
+    width: 3px;
+    min-height: 100vh;
+}
+
+/* barra de rolagem */
+
+/* Largura da barra */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+/* Fundo da barra */
+::-webkit-scrollbar-track {
+    background-color: #D30000;
+}
+
+/* Parte que se movimenta */
+::-webkit-scrollbar-thumb {
+    background-color: #970101;
+    border-radius: 10px;
+}
+
+/* Quando passa o mouse */
+::-webkit-scrollbar-thumb:hover {
+    background-color: #970101;
+}
