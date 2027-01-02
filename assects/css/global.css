@@ -5,13 +5,28 @@
 body {
     display: flex;
     align-items: stretch;
-}
 
+    display: grid;
+    grid-template-columns: 255px minmax(0, 1fr);
+}
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-size: 20px;
+    font-size: 15px;
     text-decoration: none;
     font-family: Arial, Helvetica, sans-serif; 
+}
+
+body::-webkit-scrollbar {
+    width: 10px;
+}
+
+body::-webkit-scrollbar-track {
+    background-color: #F5F5F5;
+}
+
+body::-webkit-scrollbar-thumb {
+    background-color: #bababa;
+    border-radius: 10px;
 }

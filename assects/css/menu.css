@@ -5,7 +5,7 @@
 
 .menu aside {
     background-color: #142B49;
-    width: 260px;
+    width: 200px;
     height: 100vh;
     padding: 20px;
     flex-shrink: 0;
@@ -14,20 +14,37 @@
     top: 0;
     left: 0;
     overflow-y: auto;
+    border-right: solid 3px #b00000;
 }
 .menu aside nav img {
-    height: 50px;
+    height: 30px;
 }
 
 .menu nav li {
     list-style: none;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 15px;
 }
-.menu nav a{
+
+.menu nav li img {
+    width: 34px;
+    height: 24px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.menu nav li a {
     color: white;
+    text-decoration: none;
+    margin: 0;
 }
 
 .menu .logo img {
-    height: 150px;
+    height: 100px;
     padding-left: 20px;
 }
 
@@ -41,7 +58,7 @@
 
 /* Largura da barra */
 ::-webkit-scrollbar {
-    width: 10px;
+    width: 6px;
 }
 
 /* Fundo da barra */
@@ -58,4 +75,15 @@
 /* Quando passa o mouse */
 ::-webkit-scrollbar-thumb:hover {
     background-color: #970101;
+}
+
+.menu nav li.pagina-ativa {
+    display: inline-block;
+    background-color: #ffffff47;
+    color: white;
+    border-radius: 8px;
+    padding: 8px 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
